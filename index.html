@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arne</title>
+    <link rel="icon" type="image/png" href="./images/fav.png">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Leckerli+One&family=Lilita+One&family=Patrick+Hand&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Lilita+One&family=Patrick+Hand&family=Shadows+Into+Light&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="./js/code.js"></script>
+     <style>
+        body {
+            margin: 0;
+           
+            /* background: #555151; */
+            cursor: crosshair;
+        }
+
+        .star {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        background: rgb(0, 0, 0);
+        border-radius: 50%;
+        pointer-events: none;
+        animation: fly 5s ease-out forwards;
+        }
+
+        @keyframes fly {
+            0% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--dx), var(--dy)) scale(0.5);
+            }
+        }
+    </style>
+
+</head>
+<body>
+    <!-- Navbar Html Code  -->
+    <header>
+        <nav id="navBar" class="navBar">
+            <div class="name">
+                <h1 class="textShadow logo-title"></h1>
+            </div>
+            <div class="menu-toggle" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div class="menu" id="menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#expirience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#blog">Blogs</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    </header>
+
+
+
+
+
+    <section class="hero" id="home">
+        <div class="over"></div>
+        <div class="hero-container">
+            <h1>
+                <p class="up textShadow t-white" style="font-size: 5rem; color: white !important;">HI!</p><br>
+                <p class="down">It's (<span class="textShadow t-white">Arne</span>) </p>
+            </h1>
+            <h1>I'm into <span class="auto-type"></span></h1>
+            <div class="botton box-center">
+                <div class="">
+                    <a href="https://t.me/@oasis_vadim" target="_blank"><i class="fab fa-telegram sel-icon"></i></a>
+                    <a href="https://discord.com/users/sus_sos_09" target="_blank" class="icon-parent"><i class="fab fa-discord sel-icon"></i></a>
+                    <a href="https://wa.me/+380934840463" target="_blank" class="icon-parent"><i class="fab fa-whatsapp sel-icon"></i></a>
+                    <a href="https://github.com/Arne-2000" target="_blank" class="icon-parent"><i class="fab fa-github sel-icon"></i></a>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+    <!-- Hero Section Html Code  -->
+
+
+
+
+
+    <!-- About Section Html Code -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="imgeffect">
+                <img class="my-photo" src="images/pic2.jpg" alt="">
+            </div>
+            <div class="text">
+                <p class="p1">Who Am I?</p>
+                <h2>About Me</h2>
+                <p class="p2 about-content "></p>
+                <a href="" target="_blank"><button class="save-resume-btn">Save Resume</button></a>
+            </div>
+        </div>
+    </section>
+    <!-- About Section Html Code -->
+
+    <!-- Skills Section Html Code -->
+    <section class="Skills" id="skills">
+        <div class="container">
+            <!-- <div class="heading"> -->
+                <h1 >My Skills</h1>
+            <!-- </div> -->
+            <div class="mainSkill">
+                <div class="front" >
+                    <h2>Frontend</h2>
+                    <div class="box">
+                        <div class="frontSkill">
+                            <img src="images/html.png" alt="">
+                            HTML
+                        </div>
+                        <div class="frontSkill">
+                            <img src="images/Css.png" alt="">
+                            CSS
+                        </div>
+                        <div class="frontSkill">
+                            <img src="images/js.png" alt="">
+                            JavaScript
+                        </div>
+                        <div class="frontSkill">
+                            <img src="images/react.png" alt="">
+                            ReactJs
+                        </div>
+                        <div class="frontSkill">
+                            <img src="images/bootstrap.jpg" alt="">
+                            Bootstrap
+                        </div>
+                    </div>
+                </div>
+                <div class="back">
+                    <h2>Backend</h2>
+                    <div class="box">
+                        <div class="backSkill">
+                            <img src="images/nodejs.png" alt="">
+                            NodeJs
+                        </div>
+                        <div class="backSkill">
+                            <img src="images/express-js.png" alt="">
+                            ExpressJs
+                        </div>
+                        <div class="backSkill">
+                            <img src="images/mongo.png" alt="">
+                            MongoDB
+                        </div>
+                        <div class="backSkill">
+                            <img src="images/mysql.png" alt="">
+                            SQL
+                        </div>
+                        <div class="backSkill">
+                            <img src="images/python.png" alt="">
+                            Python
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tools">
+                    <h2>Tools</h2>
+                    <div class="box">
+                        <div class="toolsSkill">
+                            <img src="images/git.png" alt="">
+                            Git
+                        </div>
+                        <div class="toolsSkill">
+                            <img src="images/github.png" alt="">
+                            Github
+                        </div>
+                        <div class="toolsSkill">
+                            <img src="images/vscode.jpg" alt="">
+                            VsCode
+                        </div>
+                        <div class="toolsSkill">
+                            <img src="images/jupyter.png" alt="">
+                            Jupyter Notebook
+                        </div>
+                        <div class="toolsSkill">
+                            <img src="images/post.png" alt="">
+                            Postman
+                        </div>
+                        <div class="toolsSkill">
+                            <img src="images/figma.png" alt="">
+                            Figma
+                        </div>
+                        <div class="toolsSkill">
+                            <img src="images/canva.jpg" alt="">
+                            Canva
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section Html Code -->
+
+
+        <!-- Project Section Html Code -->
+    <section class="project" id="projects">
+        <div class="main">
+            <h1>Projects</h1>
+            <div class="container">
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/codeblog.png" alt="Trust & Co.">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Code-Blog" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>CodeBlog</h3>
+                        <p>A platform for coders and programmers to share blogs on coding and software development.</p>
+                        <ul>
+                            <a href="https://kdgehlot2003.github.io/Code-Blog/" target="_blank"><li class="site">visit site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Code-Blog" target="_blank"><li class="github">github</li></a>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/codeblog.png" alt="Trust & Co.">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Code-Blog" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>CodeBlog</h3>
+                        <p>A platform for coders and programmers to share blogs on coding and software development.</p>
+                        <ul>
+                            <a href="https://kdgehlot2003.github.io/Code-Blog/" target="_blank"><li class="site">visit site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Code-Blog" target="_blank"><li class="github">github</li></a>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/codeblog.png" alt="Trust & Co.">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Code-Blog" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>CodeBlog</h3>
+                        <p>A platform for coders and programmers to share blogs on coding and software development.</p>
+                        <ul>
+                            <a href="https://kdgehlot2003.github.io/Code-Blog/" target="_blank"><li class="site">visit site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Code-Blog" target="_blank"><li class="github">github</li></a>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/visinory.png" alt="Tonic">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Visionary" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>Visionary</h3>
+                        <p>A website that predicts crop diseases and identifies soil types to support smarter farming.</p>
+                        <ul>
+                            <a href="https://visinory.netlify.app/" target="_blank"><li class="site">Visit Site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Visionary" target="_blank"><li class="github">Github</li></a>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/visinory.png" alt="Tonic">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Visionary" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>Visionary</h3>
+                        <p>A website that predicts crop diseases and identifies soil types to support smarter farming.</p>
+                        <ul>
+                            <a href="https://visinory.netlify.app/" target="_blank"><li class="site">Visit Site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Visionary" target="_blank"><li class="github">Github</li></a>
+                        </ul>
+                    </div>
+                </div>
+
+
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/visinory.png" alt="Tonic">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Visionary" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>Visionary</h3>
+                        <p>A website that predicts crop diseases and identifies soil types to support smarter farming.</p>
+                        <ul>
+                            <a href="https://visinory.netlify.app/" target="_blank"><li class="site">Visit Site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Visionary" target="_blank"><li class="github">Github</li></a>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-inner" style="--clr:#fff;">
+                        <div class="box">
+                            <div class="imgBox">
+                                <img src="images/tbvision.png" alt="Shower Gel">
+                            </div>
+                            <div class="icon">
+                                <a href="https://github.com/ArchitAgrawal25/Tuberculosis-Detector-TBVIISION" class="iconBox" target="_blank"> <span class="material-symbols-outlined">
+                                    arrow_outward
+                                </span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content">
+                        <h3>TBVision</h3>
+                        <p>A platform that predicts tuberculosis (TB) from chest X-rays for early and accurate diagnosis.</p>
+                        <ul>
+                            <a href="https://tbvision.netlify.app/" target="_blank"><li class="site">visit site</li></a>
+                            <a href="https://github.com/ArchitAgrawal25/Tuberculosis-Detector-TBVIISION" target="_blank"><li class="github">github</li></a>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Experience Section Html Code -->
+    <section class="Expirience" id="expirience">
+        <h1>Experience</h1>
+        <div class="container-ex">
+           <div class="timeline-block timeline-block-right">
+              <div class="marker"></div>
+              <div class="timeline-content">
+              <h3>Research Intern</h3>
+              <span>byteXL-University of West London</span>
+              <p>Pioneered image-to-text generation using custom stable diffusion techniques.<br><br>Participated in data collection, preprocessing, and analysis using Python, PyTroch, or other relevant tools.<br><br>Contributed to writing research papers and reports</p>
+              </div>
+           </div>
+  
+           <div class="timeline-block timeline-block-left">
+              <div class="marker"></div>
+              <div class="timeline-content">
+                 <h3>Hackathon</h3>
+                 <span>PU CODE 36-Hour Hackathon</span>
+                 <p>Demonstrated resilience and creativity through sustained focus and teamwork in a high-pressure, time-constrained environment<br><br>Created a tool to help farmers detect crop diseases and analyze soil, using React and FastAPI</p>
+              </div>
+           </div>
+  
+           <div class="timeline-block timeline-block-right">
+              <div class="marker"></div>
+              <div class="timeline-content">
+                 <h3>Hackathon</h3>
+                 <span>Parul Lets Hack Hackathon</span>
+                 <p>Created a TensorFlow-powered tool to diagnose tuberculosis from X-rays.<br><br>Collaborated with interdisciplinary team members, including developers, designers, and subject matter experts, to analyze problem statements and devise innovative solutions.</p>
+              </div>
+           </div>
+        </div>
+      </section>
+    <!-- Experience Section Html Code -->
+
+
+    <!-- Project Section Html Code -->
+
+    <!-- Blog Section Html Code -->
+    <section class="blogs" id="blog">
+        <div class="tit">
+            <h1>Blogs</h1>
+        </div>
+        <div class="con">
+            <div class="article-card">
+                <div class="content">
+                    <p class="title"><b>Seamless Food Delivery System Design</b></p>
+                    <a href="https://medium.com/@architagrawal063/building-a-seamless-food-delivery-app-a-comprehensive-system-design-b859afa4bbdf" target="_blank"><button class="btn">Read</button></a>
+                </div>
+                <img src="images/blog1.webp" alt="article-cover" />
+            </div>
+        </div>
+    </section>
+    <!-- Blog Section Html Code -->
+
+    <!-- Contact Section Html Code  -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h1>Contact Me</h1>
+                <p>Phone No.:<br> +91 9109631406</p>
+                <p>Email:<br> architagrawal063@gmail.com</p>
+                <p>Social Links:</p>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/archit-agrawal-860105293/" target="_blank"><img src="images/linkedin.svg" alt="LinkedIn"></a>
+                    <a href="https://github.com/ArchitAgrawal25" target="_blank"><img src="images/github.svg" alt="GitHub"></a>
+                    <a href="https://www.instagram.com/archit_agrawal_25/" target="_blank"><img src="images/instagram.svg" alt="Instagram"></a>
+                    <a href="https://medium.com/@architagrawal063" target="_blank"><img src="images/medium.svg" alt="Medium"></a>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form action="#">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section Html Code  -->
+
+    
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuToggle = document.getElementById('menuToggle');
+            const menu = document.getElementById('menu');
+            const header = document.querySelector('header');
+            const navBar = document.querySelector('.navBar');
+
+            menuToggle.addEventListener('click', function() {
+                menu.classList.toggle('active');
+            });
+
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('header-scrolled');
+                } else {
+                    header.classList.remove('header-scrolled');
+                }
+            });
+
+            document.addEventListener('click', function(event) {
+                const target = event.target;
+                const isMenuToggle = target.closest('#menuToggle');
+                const isMenu = target.closest('#menu');
+                const isNavBar = target.closest('.navBar');
+
+                if (!isMenuToggle && !isMenu && !isNavBar) {
+                    menu.classList.remove('active');
+                }
+            });
+        });
+
+       
+    </script>
+</body>
+</html>
